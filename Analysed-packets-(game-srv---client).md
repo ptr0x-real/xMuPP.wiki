@@ -14,6 +14,6 @@ Packets sent when character logs in the game world:
 | C1:F3:11 | PMSG_SKILL_LIST_SEND/PMSG_SKILL_LIST | character skills and its position in skill bar. |
 | C1:A0 | PMSG_QUEST_INFO_SEND | character quests. |
 | C2:12 | PMSG_VIEWPORT_SEND/PMSG_VIEWPORTCREATE_CHANGE | a player viewport info - used to inform the client where and how a player is. |
-| C1:0D | PMSG_VIEWPORTCREATE_CHANGE | message text to be shown in the mid-bottom screen. |
+| C1:0D | PMSG_NOTICE_SEND | message text to be shown in the mid-bottom screen. |
 | C1:F3:30 | PMSG_OPTION_DATA_SEND | character's saved hotkeys QWE, skill bar, etc. |
 | C2:C0 | PMSG_FRIEND_LIST_COUNT/PMSG_FRIEND_LIST | player's frend list. |
